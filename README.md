@@ -1,6 +1,8 @@
 
 # Hi, I'm Chelcee N. Guibang-Guibang! 
-
+<p align="center">
+  <img src="./profile.jpg"  width="200"  alt="Chelcee N. Guibang">
+</p>
 ## About Me
 
 I am a Bachelor of Science in Information Technology student at New Era University. I have an interest in web development, programming, and database management. I enjoy learning new technologies, solving problems, and developing applications that provide useful solutions.
