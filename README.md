@@ -1,5 +1,8 @@
 
 # Hi, I'm Chelcee N. Guibang-Guibang! 
+<p align="center">
+  <img src="./profile.jpg" width="200" alt="Chelcee N. Guibang">
+</p>
 
 ## About Me
 
