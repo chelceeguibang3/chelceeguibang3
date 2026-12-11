@@ -32,5 +32,5 @@ New Era University
 
 ## You May Reach Me At
 
-- **LinkedIn:** www.linkedin.com/in/guibang-guibang-chelcee-8a9958455
+- **LinkedIn:** linkedin.com/in/chelcee-guibang-guibang-8a9958455
 - **Email:** chelceeguibang3@gmail.com
